@@ -4,6 +4,7 @@
 *.tfstate.backup
 *.tfstate.*.backup
 *.tfplan
+tfplan
 crash.log
 
 # Credentials / secrets
